@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./banner.png" width="480" alt="Profile banner" />
+  <img src="https://media.giphy.com/media/YmZOBDYBcmWK4/giphy.gif" width="480" alt="Light Yagami — Death Note" />
 </p>
 
 i'm a **computer science student and ai engineer** interested in ai agents, model evaluation, and developer tooling. i spend most of my time building things, figuring out why they break, and learning how to make them work better.
